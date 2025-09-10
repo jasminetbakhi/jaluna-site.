@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jaluna | Streetwear for Baddies</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+
+    /* Navigation */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: #111;
+      border-bottom: 2px solid hotpink;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: hotpink;
+      text-shadow: 0 0 15px hotpink, 0 0 25px deeppink;
+      font-weight: 900;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: hotpink;
+      text-shadow: 0 0 10px hotpink;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(180deg, rgba(0,0,0,0.8), rgba(0,0,0,0.95)),
+                  url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 4rem;
+      color: #fff;
+      text-transform: uppercase;
+      text-shadow: 0 0 20px hotpink, 0 0 40px deeppink;
+    }
+
+    .hero p {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      max-width: 600px;
+      color: #ccc;
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 15px 40px;
+      border: 2px solid hotpink;
+      color: hotpink;
+      background: transparent;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .btn:hover {
+      background: hotpink;
+      color: #000;
+      text-shadow: none;
+      box-shadow: 0 0 20px hotpink;
+    }
+
+    /* Featured Products */
+    .products {
+      padding: 60px 20px;
+      text-align: center;
+      background: #000;
+    }
+
+    .products h3 {
+      font-size: 2.5rem;
+      color: hotpink;
+      text-shadow: 0 0 10px deeppink;
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 0 20px;
+    }
+
+    .item {
+      background: #111;
+      padding: 20px;
+      border: 2px solid #222;
+      transition: 0.3s;
+      border-radius: 10px;
+    }
+
+    .item:hover {
+      border-color: hotpink;
+      box-shadow: 0 0 20px hotpink;
+    }
+
+    .item img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .item h4 {
+      margin-top: 15px;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jaluna</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Collections</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Fierce. Bold. Jaluna.</h2>
+    <p>Streetwear designed for the boldest baddies — make every street your runway with Jaluna’s fierce urban fits.</p>
+    <button class="btn">Shop Now</button>
+  </section>
+
+  <section class="products">
+    <h3>🔥 Featured Fits</h3>
+    <div class="grid">
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1612423284934-285f6dd3c70c?auto=format&fit=crop&w=800&q=80" alt="Streetwear Fit 1">
+        <h4>Pink Glow Hoodie</h4>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1602810318383-e3a2a0a89e46?auto=format&fit=crop&w=800&q=80" alt="Streetwear Fit 2">
+        <h4>Urban Queen Jacket</h4>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1520975698519-59c42a29d3a6?auto=format&fit=crop&w=800&q=80" alt="Streetwear Fit 3">
+        <h4>Boss Babe Joggers</h4>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
